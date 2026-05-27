@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hwb(31 85% 5%);
+    min-height: auto;
+    padding: 40px 16px;
+}
+
+.container{
+    font-family: 'Outfit', sans-serif;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(30, 10%, 34%);
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    border-radius: 16px;
+    overflow: hidden;
+    padding-bottom: 32px;
+}
+.main{}
+.top{
+     margin: 0 32px;
+     margin-bottom: 20px;
+}
+img{
+    width: 100%;
+    display: block;
+    margin: auto;
+    padding: 16px;
+    border-radius: 30px;
+    border: hsl(0, 0%, 100%);
+}
+h1 {
+    font-size: clamp(28px, 4vw, 40px);
+    margin: 30px 1px;
+    font-family: 'Young Serif', serif;
+    color: hsl(24, 5%, 18%);
+}
+
+h2 {
+    font-size: clamp(20px, 2.5vw, 26px);
+    font-weight: 400;
+    margin-top: 24px;
+    margin-bottom: 24px;
+    margin-left: 1px;
+    margin-right: 1px;
+    color: hsl(14, 45%, 36%);
+    font-family: 'Young Serif', serif;
+}
+
+h3 {
+    color: hsl(332, 51%, 32%);
+    font-size: 20px;
+}
+h4{
+    color: hsl(332, 51%, 32%);
+    margin: 10px;
+}
+.intro{
+    padding: 16px;
+    margin: 10px 32px;
+}
+.intro p{
+    font-size: 13px;
+}
+
+.prep{
+    background-color: hsl(30, 54%, 90%);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 10px 32px;
+}
+.prep ul{
+    list-style-type: none;
+}
+
+.prep li{
+    margin-bottom: 10px;
+    padding-left: 16px;
+    position: relative;
+}
+.prep li:before {
+    content: "•";
+    color: hsl(332, 51%, 32%);;
+    position: absolute;
+    left: 0;
+}
+.prep strong {
+    color: hsl(30, 10%, 34%);
+}
+.ingre{
+    margin: 10px 32px;
+    padding: 16px;
+}
+.ingre ul{
+    list-style-type: none;
+}
+
+.ingre li{
+    margin-bottom: 10px;
+    padding-left: 16px;
+    position: relative;
+    margin-left: 10px;
+}
+.ingre li:before {
+    content: "•";
+    color: hsl(332, 51%, 32%);;
+    position: absolute;
+    left: 0;
+}
+hr {
+    margin: 0 32px;
+    border: none;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.instru{
+    margin: 15px 32px;
+    counter-reset: list-number;
+}
+.instru ol{
+    padding-left: 20px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.instru li{
+    margin-bottom: 16px;
+    padding-left: 16px;
+    counter-increment: list-number;
+}
+.instru strong{
+      color: hsl(332, 51%, 32%);
+}
+
+.instru li::marker {
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+.nut{
+    margin: 15px 32px;
+}
+.nut1{
+    color: hsl(30, 10%, 34%);
+    margin: 0 0 8px 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+tr {
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+tr:last-child {
+    border-bottom: none;
+}
+
+td {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 24px;
+}
+
+td:first-child {
+    color: hsl(30, 10%, 34%);
+}
+
+td:last-child {
+    color: hsl(14, 45%, 36%);
+    font-weight: 700;
+}
+
+
+@media (max-width: 480px) {
+    body {
+        padding: 0;
+    }
+    .container {
+        border-radius: 0;
+        max-width: 100%;
+    }
+    img {
+        padding: 0;
+        border-radius: 0;
+    }
+    .top, .prep, .ingre, .instru, .nut, hr {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}
